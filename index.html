@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Christmas 3D Gallery Hand</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <div id="ui-container">
+      <button id="start-btn" onclick="startApp()">🎄 BẮT ĐẦU / START 🎄</button>
+      <div id="loading">Đang tải AI... <br />(Giữ máy ổn định)</div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+    <video class="input_video" playsinline></video>
+
+    <div id="content-layer">
+      <div class="top">
+        <h1 class="title">Merry Christmas</h1>
+        <div class="sub">
+          Move tay trái/phải để xoay • Pinch để mở/zoom ảnh • Mở đủ sẽ “snap”
+          vào ảnh gần nhất
+        </div>
+      </div>
+
+      <div class="stage">
+        <div id="gallery-wrap">
+          <div id="carousel"></div>
+          <div class="center-glow"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
