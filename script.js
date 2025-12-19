@@ -2,16 +2,24 @@
 // CONFIG: “TRANG CHỮ” TRONG KHUNG (thay vì ảnh)
 // =====================
 const TEXT_CARDS = [
-  { title: "Merry Christmas", sub: "Joy • Peace • Love", tone: "gold" },
-  { title: "Happy Holidays", sub: "May your days sparkle bright", tone: "ice" },
-  { title: "Warm Wishes", sub: "Family • Friends • Cozy nights", tone: "rose" },
   {
-    title: "Season’s Greetings",
-    sub: "Make a wish and shine",
+    title: "🍀🍀🍀",
+    sub: "🌟Chúc em thi tốt nhe🌟Có nhiều sức khỏe, thành công may mắn",
+    tone: "gold",
+  },
+  { title: "🍀🍀🍀", sub: "Ông trời phù hộ em 😀", tone: "ice" },
+  {
+    title: "🍀🍀🍀",
+    sub: "Có nhiều sức khỏe, thành công may mắn",
+    tone: "rose",
+  },
+  {
+    title: "🍀🍀🍀",
+    sub: "Good Luck",
     tone: "amethyst",
   },
-  { title: "Cheers!", sub: "Let it snow ✨", tone: "sapphire" },
-  { title: "Happy New Year", sub: "New hopes • New light", tone: "emerald" },
+  { title: "🍀🍀🍀", sub: "Người đẹp thi tốt nha", tone: "sapphire" },
+  { title: "🍀🍀🍀", sub: "🍀🍀🍀", tone: "emerald" },
 ];
 
 // =====================
